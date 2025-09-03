@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Tour Cost Calculator</title>
+</head>
+<body>
+    <h2>Tour Cost Calculator</h2>
+    
+    <form onsubmit="return showCostDetails()">
+        <label for="tourType">Select Tour:</label>
+        <select id="tourType" required>
+            <option value="City Sightseeing">City Sightseeing</option>
+            <option value="Historical Tour">Historical Tour</option>
+            <option value="Adventure Trip">Adventure Trip</option>
+        </select>
+        <br><br>
+
+        <label for="numDays">Number of Days:</label>
+        <input type="number" id="numDays" min="1" required>
+        <br><br>
+
+        <label for="numPeople">Number of People:</label>
+        <input type="number" id="numPeople" min="1" required>
+        <br><br>
+
+        <input type="submit" value="Calculate Cost">
+    </form>
+
+    <p id="result"></p>
+
+    <script src="tour.js"></script>
+</body>
+</html>

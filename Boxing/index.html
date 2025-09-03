@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Ultimate Boxing Showdown</title>
+    <style>
+        .success {
+            color: green;
+        }
+        .error {
+            color: red;
+        }
+    </style>
+</head>
+<body>
+    <h2>Ultimate Boxing Showdown Registration</h2>
+
+    <form onsubmit="return displayResult()">
+        <label for="fullName">Full Name:</label>
+        <input type="text" id="fullName" required><br><br>
+
+        <label for="phoneNumber">Phone Number:</label>
+        <input type="text" id="phoneNumber" required><br><br>
+
+        <label for="clubCode">Club Code:</label>
+        <input type="text" id="clubCode" required><br><br>
+
+        <input type="submit" value="Register">
+    </form>
+
+    <div id="output"></div>
+
+    <script src="showdown.js"></script>
+</body>
+</html>
